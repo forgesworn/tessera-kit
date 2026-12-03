@@ -7,6 +7,8 @@
 > tests that one key against the blob LOCALLY. The blob carries 16-bit
 > fingerprints, not keys, so members cannot be enumerated.
 
+Needs: Node.js 22+ or a browser. No network of its own (the caller fetches the filter), no money, no account. Signing uses a server key; Nostr only via an optional subpath.
+
 tessera-kit is a TypeScript library for non-enumerable membership-presence
 filters, built on a clean-room Binary Fuse 16 port with a custom signed byte
 format (`KFLT`). ESM-only, Node ≥ 22. Three deps: `@noble/curves`,

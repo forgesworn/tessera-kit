@@ -2,6 +2,8 @@
 
 **Privacy-preserving membership-presence filter — build, sign, and serialize a non-enumerable Binary Fuse filter so a client can answer "is this person here?" locally, without the server ever exposing a member list or a query API.**
 
+**Needs:** Node.js 22+ or a browser. No network of its own (the caller fetches the filter), no money, no account. Signing uses a server key; Nostr only via an optional subpath.
+
 [![npm](https://img.shields.io/npm/v/%40forgesworn%2Ftessera-kit)](https://www.npmjs.com/package/@forgesworn/tessera-kit)
 [![licence](https://img.shields.io/npm/l/%40forgesworn%2Ftessera-kit)](https://github.com/forgesworn/tessera-kit/blob/main/LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-native-blue)

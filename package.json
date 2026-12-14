@@ -56,9 +56,9 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@noble/curves": "^2.4.0",
+    "@noble/curves": "^2.5.0",
     "@noble/hashes": "^2.0.1",
-    "@scure/base": "^2.4.0"
+    "@scure/base": "^2.5.1"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^5.1.2",
